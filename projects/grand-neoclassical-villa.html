@@ -1,3 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="Grand Neoclassical Villa, a residential architectural design for conjoined residential blocks in Lafto, Addis Ababa, Ethiopia, by 2:20 Partners."
+  >
+
+  <title>Grand Neoclassical Villa | 2:20 Partners</title>
+
+  <link rel="stylesheet" href="../assets/site.css?v=8">
+
+  <style>
+    .ayat-hero {
+      padding: 80px 0 55px;
+      background: var(--cream);
+    }
+
+    .ayat-hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(42px, 6vw, 72px);
+      font-weight: 300;
+      margin: 25px 0 15px;
+    }
+
+    .ayat-hero .it {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .ayat-description {
+      max-width: 700px;
+      color: var(--ink-mid);
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .ayat-media {
+      padding: 50px 0 90px;
+    }
+
+    .ayat-media h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 38px;
+      font-weight: 400;
+      margin-bottom: 25px;
+    }
+
+    .ayat-photo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .ayat-photo-grid img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .ayat-back {
+      margin-top: 45px;
+    }
+
+    @media (max-width: 768px) {
+      .ayat-hero {
+        padding: 55px 0 35px;
+      }
+
+      .ayat-photo-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .ayat-photo-grid img {
+        height: 260px;
+      }
+
+      .ayat-media h2 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
 <section class="ayat-hero">
   <div class="container">
 
@@ -9,15 +99,18 @@
       <span>Grand Neoclassical Villa</span>
     </div>
 
-    <div class="eyebrow">Residential</div>
+    <div class="eyebrow">
+      RESIDENCE · ARCHITECTURAL DESIGN
+    </div>
 
     <h1>
       Grand Neoclassical <span class="it">Villa</span>
     </h1>
 
     <p class="ayat-description">
-      A neoclassical architectural design featuring
-      conjoined residential blocks in Lafto, Addis Ababa.
+      A neoclassical architectural design for conjoined
+      residential blocks, combining classical elegance
+      with a distinctive residential character.
     </p>
 
     <div class="stats-row">
@@ -33,13 +126,8 @@
       </span>
 
       <span>
-        <strong>Residential Architectural Design</strong>
+        <strong>Residential Architecture</strong>
         PROJECT TYPE
-      </span>
-
-      <span>
-        <strong>Not specified</strong>
-        YEAR
       </span>
 
       <span>
@@ -51,3 +139,38 @@
 
   </div>
 </section>
+
+<section class="ayat-media">
+  <div class="container">
+
+    <h2>Project <span class="it">Gallery</span></h2>
+
+    <div class="ayat-photo-grid">
+
+      <img
+        src="../images/projects/grand-neoclassical-villa.png"
+        alt="Grand Neoclassical Villa - Main View"
+        loading="lazy"
+      >
+
+      <img
+        src="../images/projects/grand-neoclassical-villa-2.png"
+        alt="Grand Neoclassical Villa - Additional View"
+        loading="lazy"
+      >
+
+    </div>
+
+    <div class="ayat-back">
+      <a href="./" class="btn btn-dark">
+        ← Back to Projects
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<script src="../assets/nav.js" defer></script>
+
+</body>
+</html>
