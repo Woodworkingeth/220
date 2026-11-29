@@ -4,116 +4,152 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <meta name="description" content="Explore Diplomat Apartments, an apartment design project in Juba, South Sudan, by 2:20 Partners.">
+
   <title>Diplomat Apartments | 2:20 Partners</title>
 
-  <meta
-    name="description"
-    content="Diplomat Apartments, an apartment design project in Juba, South Sudan, by 2:20 Partners."
-  >
-
   <link rel="stylesheet" href="../assets/site.css?v=8">
+
+  <style>
+    .ayat-hero {
+      padding: 80px 0 55px;
+      background: var(--cream);
+    }
+
+    .ayat-hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(42px, 6vw, 72px);
+      font-weight: 300;
+      margin: 25px 0 15px;
+    }
+
+    .ayat-hero .it {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .ayat-description {
+      max-width: 700px;
+      color: var(--ink-mid);
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .ayat-media {
+      padding: 50px 0 90px;
+    }
+
+    .ayat-media h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 38px;
+      font-weight: 400;
+      margin-bottom: 25px;
+    }
+
+    .ayat-photo-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .ayat-photo-grid img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .ayat-back {
+      margin-top: 45px;
+    }
+
+    @media (max-width: 768px) {
+      .ayat-hero {
+        padding: 55px 0 35px;
+      }
+
+      .ayat-photo-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .ayat-photo-grid img {
+        height: 260px;
+      }
+
+      .ayat-media h2 {
+        font-size: 30px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-  <div id="site-nav"></div>
+<section class="ayat-hero">
+  <div class="container">
 
-  <section class="ayat-hero">
-    <div class="container">
+    <div class="crumbs">
+      <a href="../">Home</a>
+      <span class="sep">/</span>
+      <a href="./">Projects</a>
+      <span class="sep">/</span>
+      <span>Diplomat Apartments</span>
+    </div>
 
-      <div class="crumbs">
-        <a href="/">Home</a>
-        <span>/</span>
-        <a href="/#projects">Projects</a>
-        <span>/</span>
-        <span>Diplomat Apartments</span>
-      </div>
+    <div class="eyebrow">Residential · Apartment Design</div>
 
-      <div class="eyebrow">Residential</div>
+    <h1>Diplomat <span class="it">Apartments</span></h1>
 
-      <h1>
-        Diplomat <span class="it">Apartments</span>
-      </h1>
+    <p class="ayat-description">
+      An apartment design project located in
+      Juba, South Sudan, with a total project
+      area of 1,685 square meters.
+    </p>
 
-      <p class="ayat-description">
-        An apartment design project located in Juba, South Sudan,
-        with a total project area of 1,685 square meters.
-      </p>
+  </div>
+</section>
 
-      <div class="stats-row">
+<section class="ayat-media">
+  <div class="container">
 
-        <span>
-          <strong>Juba</strong>
-          Location
-        </span>
+    <h2>Project <span class="it">Gallery</span></h2>
 
-        <span>
-          <strong>South Sudan</strong>
-          Country
-        </span>
+    <div class="ayat-photo-grid">
 
-        <span>
-          <strong>Apartment Design</strong>
-          Project Type
-        </span>
+      <img
+        src="../images/projects/diplomat-apartments.jpg"
+        alt="Diplomat Apartments - Main View"
+        loading="lazy"
+      >
 
-        <span>
-          <strong>1,685 m²</strong>
-          Area
-        </span>
+      <img
+        src="../images/projects/diplomat-apartments-2.jpg"
+        alt="Diplomat Apartments - Additional View 2"
+        loading="lazy"
+      >
 
-      </div>
+      <img
+        src="../images/projects/diplomat-apartments-3.jpg"
+        alt="Diplomat Apartments - Additional View 3"
+        loading="lazy"
+      >
+
+      <img
+        src="../images/projects/diplomat-apartments-4.jpg"
+        alt="Diplomat Apartments - Additional View 4"
+        loading="lazy"
+      >
 
     </div>
-  </section>
 
-  <section class="ayat-media">
-    <div class="container">
-
-      <h2>
-        Project <span class="it">Gallery</span>
-      </h2>
-
-      <div class="ayat-photo-grid">
-
-        <img
-          src="/images/projects/diplomat-apartments.jpg"
-          alt="Diplomat Apartments, Juba"
-          loading="lazy"
-        >
-
-        <img
-          src="/images/projects/diplomat-apartments-2.jpg"
-          alt="Diplomat Apartments architectural design"
-          loading="lazy"
-        >
-
-        <img
-          src="/images/projects/diplomat-apartments-3.jpg"
-          alt="Diplomat Apartments project view"
-          loading="lazy"
-        >
-
-        <img
-          src="/images/projects/diplomat-apartments-4.jpg"
-          alt="Diplomat Apartments design"
-          loading="lazy"
-        >
-
-      </div>
-
-      <div class="ayat-back">
-        <a href="/" class="btn btn-dark">
-          ← Back to Projects
-        </a>
-      </div>
-
+    <div class="ayat-back">
+      <a href="./" class="btn btn-dark">← Back to Projects</a>
     </div>
-  </section>
 
-  <div id="site-footer"></div>
+  </div>
+</section>
 
-  <script src="/assets/nav.js"></script>
+<script src="../assets/nav.js" defer></script>
 
 </body>
 </html>
