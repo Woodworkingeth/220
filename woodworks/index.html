@@ -168,7 +168,26 @@
     border-top: 2px solid var(--gold);
     transition: background .2s ease;
   }
+  .cat {
+    display: block; color: inherit; text-decoration: none; cursor: pointer;
+  }
   .cat:hover { background: var(--cream); }
+  .cat:focus-visible { outline: 3px solid var(--gold-deep); outline-offset: -4px; }
+  .ww-category-projects {
+    padding: 64px 0; border-top: 1px solid var(--line);
+    scroll-margin-top: 90px;
+  }
+  .ww-category-projects h2 {
+    font-family: 'Cormorant Garamond', serif; font-weight: 300;
+    font-size: 38px; line-height: 1.05; margin: 0 0 16px; color: var(--ink);
+  }
+  .ww-category-projects p {
+    color: var(--ink-mid); margin: 0; font-size: 15px; line-height: 1.7;
+  }
+  .ww-category-projects .project-placeholder {
+    padding: 28px; margin-top: 22px; border: 1px solid var(--line);
+    background: var(--cream-alt); color: var(--ink-mid);
+  }
   .cat .num {
     font-family: 'Cormorant Garamond', serif;
     font-size: 15px; letter-spacing: 0.14em; color: var(--gold-text);
@@ -327,7 +346,7 @@
 
 <section class="ww-hero" id="main" aria-label="Hero">
   <div class="ww-hero-img">
-    <picture class="ww-hero-pic"><source type="image/webp" srcset="../images/home/walnut-kitchen-custom-joinery-800.webp 800w, ../images/home/walnut-kitchen-custom-joinery-lg.webp 1448w" sizes="(max-width: 768px) 100vw, 50vw" /><img src="../images/home/walnut-kitchen-custom-joinery-800.jpg" srcset="../images/home/walnut-kitchen-custom-joinery-800.jpg 800w, ../images/home/walnut-kitchen-custom-joinery-lg.jpg 1448w" sizes="(max-width: 768px) 100vw, 50vw" width="1448" height="1086" alt="Walnut kitchen with dovetailed island, stone counter and brass pendants by 2:20 Woodworks" fetchpriority="high" decoding="async" /></picture>
+    <img src="../images/220-woodworks-cover.jpg" width="1448" height="1086" alt="2:20 Woodworks custom joinery and woodworking cover" fetchpriority="high" decoding="async" />
   </div>
   <div class="ww-hero-content">
     <div class="crumbs">
@@ -379,38 +398,57 @@
       </div>
     </div>
     <div class="cat-grid reveal">
-      <div class="cat">
+      <a class="cat" href="#custom-kitchens-projects" aria-label="View custom kitchens projects">
         <div class="num">01</div>
         <h3>Custom <span class="it">Kitchens</span></h3>
         <p>Full kitchens from cabinetry to islands to integrated appliances. Hardwood frames, soft-close hardware, stone or wood counters, brass or steel fixtures — built to the architect's plan, fitted to the millimeter.</p>
-      </div>
-      <div class="cat">
+      </a>
+      <a class="cat" href="#walk-in-closets-projects" aria-label="View walk in closets projects">
         <div class="num">02</div>
         <h3>Walk-In <span class="it">Closets</span></h3>
         <p>Dressing rooms designed for how you actually live. Floor-to-ceiling cabinetry, integrated lighting, dressing islands, jewelry drawers, and pull-outs sized to your wardrobe.</p>
-      </div>
-      <div class="cat">
+      </a>
+      <a class="cat" href="#vanities-bathrooms-projects" aria-label="View vanities bathrooms projects">
         <div class="num">03</div>
         <h3>Vanities &amp; <span class="it">Bathrooms</span></h3>
         <p>Wall-hung or freestanding vanities with our signature integrated stone-and-wood sinks. Floating shelves, medicine cabinets, and tall towers — built to match the cabinetry of the rest of the home.</p>
-      </div>
-      <div class="cat">
+      </a>
+      <a class="cat" href="#doors-hardware-projects" aria-label="View doors hardware projects">
         <div class="num">04</div>
         <h3>Doors &amp; <span class="it">Hardware</span></h3>
         <p>Solid hardwood doors — interior, exterior, pocket, pivot — with brass or matte-black hardware. Finished in matching tones to the floor and trim.</p>
-      </div>
-      <div class="cat">
+      </a>
+      <a class="cat" href="#built-ins-millwork-projects" aria-label="View built ins millwork projects">
         <div class="num">05</div>
         <h3>Built-Ins &amp; <span class="it">Millwork</span></h3>
         <p>Library walls, media units, mudroom benches, banquettes, paneling, and trim. The structural carpentry that makes a home feel finished.</p>
-      </div>
-      <div class="cat">
+      </a>
+      <a class="cat" href="#statement-furniture-projects" aria-label="View statement furniture projects">
         <div class="num">06</div>
         <h3>Statement <span class="it">Furniture</span></h3>
         <p>One-off dining tables, beds, desks, sideboards, and seating. Made in Ethiopian hardwoods to a bespoke commission and signed by the maker.</p>
-      </div>
+      </a>
     </div>
   </div>
+</section>
+
+<section class="ww-category-projects" id="custom-kitchens-projects">
+  <div class="container"><h2>Custom Kitchens</h2><p>Kitchen projects will be added to this category.</p><div class="project-placeholder">Projects coming soon.</div></div>
+</section>
+<section class="ww-category-projects" id="walk-in-closets-projects">
+  <div class="container"><h2>Walk-In Closets</h2><p>Walk-in closet projects will be added to this category.</p><div class="project-placeholder">Projects coming soon.</div></div>
+</section>
+<section class="ww-category-projects" id="vanities-bathrooms-projects">
+  <div class="container"><h2>Vanities &amp; Bathrooms</h2><p>Vanity and bathroom joinery projects will be added to this category.</p><div class="project-placeholder">Projects coming soon.</div></div>
+</section>
+<section class="ww-category-projects" id="doors-hardware-projects">
+  <div class="container"><h2>Doors &amp; Hardware</h2><p>Door and hardware projects will be added to this category.</p><div class="project-placeholder">Projects coming soon.</div></div>
+</section>
+<section class="ww-category-projects" id="built-ins-millwork-projects">
+  <div class="container"><h2>Built-Ins &amp; Millwork</h2><p>Built-in and millwork projects will be added to this category.</p><div class="project-placeholder">Projects coming soon.</div></div>
+</section>
+<section class="ww-category-projects" id="statement-furniture-projects">
+  <div class="container"><h2>Statement Furniture</h2><p>Custom furniture projects will be added to this category.</p><div class="project-placeholder">Projects coming soon.</div></div>
 </section>
 
 <section class="materials">
