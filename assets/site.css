@@ -1107,3 +1107,19 @@ html:lang(am) .it, html:lang(am) em, html:lang(am) blockquote { font-style: norm
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
+
+/* Custom Kitchens - mobile image display */
+@media (max-width: 600px) {
+  #custom-kitchens-projects .cupboard-gallery {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  #custom-kitchens-projects .cupboard-gallery img {
+    width: 100%;
+    height: auto !important;
+    max-height: 350px;
+    object-fit: contain;
+    display: block;
+  }
+}
