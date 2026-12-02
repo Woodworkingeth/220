@@ -1108,18 +1108,31 @@ html:lang(am) .it, html:lang(am) em, html:lang(am) blockquote { font-style: norm
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
 
-/* Custom Kitchens - mobile image display */
+/* Custom Kitchens - larger mobile photos */
 @media (max-width: 600px) {
+  #custom-kitchens-projects .project-placeholder {
+    padding: 16px !important;
+  }
+
   #custom-kitchens-projects .cupboard-gallery {
-    grid-template-columns: 1fr;
-    gap: 20px;
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+    width: 100% !important;
   }
 
   #custom-kitchens-projects .cupboard-gallery img {
-    width: 100%;
+    width: 100% !important;
+    max-width: 100% !important;
     height: auto !important;
-    max-height: 350px;
-    object-fit: contain;
-    display: block;
+    max-height: none !important;
+    object-fit: contain !important;
+    display: block !important;
+  }
+
+  #custom-kitchens-projects video {
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
   }
 }
