@@ -144,8 +144,22 @@
   .partner p { font-size: 15.5px; color: var(--ink-mid); line-height: 1.75; margin: 0; }
 
   .projects-grid {
-    display: grid; grid-template-columns: 1.2fr 1fr 1fr; grid-template-rows: 1fr 1fr;
-    gap: 16px; height: 720px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1fr;
+    grid-auto-rows: 340px;
+    gap: 16px;
+    height: auto;
+  }
+  .projects-grid .proj-tile {
+    min-height: 0;
+    opacity: 1;
+    transition: opacity .35s ease, transform .35s ease;
+  }
+  .projects-grid .proj-tile.is-changing { opacity: .35; }
+  .projects-grid .proj-tile img {
+    width: 100%; height: 100%; object-fit: cover;
+    transition: transform 1.2s ease, opacity .35s ease;
+    display: block;
   }
   .proj-tile {
     position: relative; overflow: hidden;
@@ -279,6 +293,16 @@
     .about-left h2 { font-size: 42px; }
     .cta-band h2 { font-size: 38px; }
     .cta-band { padding: 64px 0; }
+  }
+
+  @media (max-width: 1024px) {
+    .projects-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 300px; height: auto; }
+    .proj-tile.featured { grid-row: span 1; }
+  }
+  @media (max-width: 640px) {
+    .projects-grid { grid-template-columns: 1fr; grid-auto-rows: 280px; }
+    .proj-tile { height: auto; }
+    .proj-tile.featured { height: auto; }
   }
 </style>
 </head>
@@ -499,40 +523,40 @@
       </div>
       <a href="projects/" class="link-arrow">View All Projects</a>
     </div>
-    <div class="projects-grid">
-      <a href="projects/" class="proj-tile featured reveal">
-        <img width="1024" height="576" src="./images/projects/mixed-use.jpg" alt="Commercial office building with landscaped facade — 2:20 Partners, Addis Ababa" loading="lazy" decoding="async" data-fallback="true" />
+    <div class="projects-grid" id="addisProjectSlideshow" aria-label="Rotating selection of Addis Ababa projects">
+      <a href="./projects/yeshi-sisay-building.html" class="proj-tile featured reveal" data-slide-index="0">
+        <img width="1024" height="768" src="./images/projects/yeshi-sisay-building-1.jpg" alt="Yeshi Sisay mixed-use building in Bella, Addis Ababa, Ethiopia" loading="lazy" decoding="async" />
         <div class="meta">
-          <small>Commercial · 2025</small>
-          <h4>Bole <span class="it">Office</span> &amp; Retail</h4>
+          <small>Mixed-Use</small>
+          <h4>Yeshi Sisay Building</h4>
         </div>
       </a>
-      <a href="projects/" class="proj-tile reveal">
-        <img width="853" height="1024" src="./images/projects/villa.jpg" alt="Bole private villa — luxury home design and construction" loading="lazy" decoding="async" data-fallback="true" />
+      <a href="./projects/the-capitains-apartment.html" class="proj-tile reveal" data-slide-index="1">
+        <img width="1024" height="768" src="./images/projects/the-capitains-apartment-1.jpg" alt="The Capitains Apartment at Bole Homes, Addis Ababa, Ethiopia" loading="lazy" decoding="async" />
         <div class="meta">
-          <small>Residential · 2023</small>
-          <h4>Bole <span class="it">Private</span> Villa</h4>
+          <small>Residential</small>
+          <h4>The Capitains Apartment</h4>
         </div>
       </a>
-      <a href="projects/" class="proj-tile reveal">
-        <img width="853" height="1024" src="./images/projects/hayat-residence.jpg" alt="Five-story apartment building with wood and glass facade — 2:20 Partners, Addis Ababa" loading="lazy" decoding="async" data-fallback="true" />
+      <a href="./projects/bole-bulbula-residence-renovation.html" class="proj-tile reveal" data-slide-index="2">
+        <img width="1024" height="768" src="./images/projects/bole-bulbula-residence.jpg" alt="Bole Bulbula Residence Renovation in Addis Ababa, Ethiopia" loading="lazy" decoding="async" />
         <div class="meta">
-          <small>Multi-Family · 2024</small>
-          <h4>Bole <span class="it">Apartment</span> Tower</h4>
+          <small>Residential · Renovation</small>
+          <h4>Bole Bulbula Residence Renovation</h4>
         </div>
       </a>
-      <a href="projects/" class="proj-tile reveal">
-        <img width="768" height="1024" src="./images/projects/commercial-midrise.jpg" alt="CMC commercial mid-rise — stone-glass facade" loading="lazy" decoding="async" data-fallback="true" />
+      <a href="./projects/amce-apartment.html" class="proj-tile reveal" data-slide-index="3">
+        <img width="1024" height="768" src="./images/projects/amce-apartment.jpg" alt="AMCE Apartment in Megenagna, Addis Ababa, Ethiopia" loading="lazy" decoding="async" />
         <div class="meta">
-          <small>Commercial · 2025</small>
-          <h4>CMC <span class="it">Mid-rise</span></h4>
+          <small>Residential · Apartment Design</small>
+          <h4>AMCE Apartment</h4>
         </div>
       </a>
-      <a href="woodworks/" class="proj-tile reveal">
-        <img width="819" height="1024" src="./images/woodworks-detail.jpg" alt="Custom wardrobe and millwork by 2:20 Woodworks, Addis Ababa" loading="lazy" decoding="async" data-fallback="true" />
+      <a href="./projects/grand-neoclassical-villa.html" class="proj-tile reveal" data-slide-index="4">
+        <img width="1024" height="768" src="./images/projects/grand-neoclassical-villa.png" alt="Grand Neoclassical Villa in Lafto, Addis Ababa, Ethiopia" loading="lazy" decoding="async" />
         <div class="meta">
-          <small>Joinery · 2024</small>
-          <h4>2:20 <span class="it">Woodworks</span> Studio</h4>
+          <small>Residential · Architectural Design</small>
+          <h4>Grand Neoclassical Villa</h4>
         </div>
       </a>
     </div>
@@ -794,5 +818,64 @@
   })();
 </script>
 <script src="./assets/nav.js" defer></script>
+
+<script>
+  // Rotating selection of projects located in Addis Ababa.
+  // Each cycle displays five different projects; the full selection rotates through all projects.
+  (() => {
+    const projects = [{"title": "Yeshi Sisay Building", "category": "Mixed-Use", "src": "./images/projects/yeshi-sisay-building-1.jpg", "href": "./projects/yeshi-sisay-building.html", "alt": "Yeshi Sisay mixed-use building in Bella, Addis Ababa, Ethiopia"}, {"title": "The Capitains Apartment", "category": "Residential", "src": "./images/projects/the-capitains-apartment-1.jpg", "href": "./projects/the-capitains-apartment.html", "alt": "The Capitains Apartment at Bole Homes, Addis Ababa, Ethiopia"}, {"title": "Bole Bulbula Residence Renovation", "category": "Residential · Renovation", "src": "./images/projects/bole-bulbula-residence.jpg", "href": "./projects/bole-bulbula-residence-renovation.html", "alt": "Bole Bulbula Residence Renovation in Addis Ababa, Ethiopia"}, {"title": "AMCE Apartment", "category": "Residential · Apartment Design", "src": "./images/projects/amce-apartment.jpg", "href": "./projects/amce-apartment.html", "alt": "AMCE Apartment in Megenagna, Addis Ababa, Ethiopia"}, {"title": "Grand Neoclassical Villa", "category": "Residential · Architectural Design", "src": "./images/projects/grand-neoclassical-villa.png", "href": "./projects/grand-neoclassical-villa.html", "alt": "Grand Neoclassical Villa in Lafto, Addis Ababa, Ethiopia"}, {"title": "Ayat 49", "category": "Residential", "src": "./images/projects/ayat-49/cover.jpg", "href": "./projects/ayat-49.html", "alt": "Ayat 49 residential development in Addis Ababa, Ethiopia"}, {"title": "Kotebe House", "category": "Residential · 2019", "src": "./images/projects/kotebe-residence.jpg?v=2", "href": "./projects/kotebe-house.html", "alt": "Kotebe House in Kotebe 02, Addis Ababa, Ethiopia"}, {"title": "Bole Office Fit-Out", "category": "Commercial · 2024", "src": "./images/projects/hayat-residence.jpg", "href": "./projects/", "alt": "Bole office fit-out project in Addis Ababa, Ethiopia"}, {"title": "Harmony Hotel", "category": "Interior · Fit-Out", "src": "./images/projects/harmony-hotel.png", "href": "./projects/harmony-hotel.html", "alt": "Harmony Hotel interior renovation in Bole, Addis Ababa, Ethiopia"}, {"title": "Grandeur Ceramic Showroom & Shop", "category": "Interior & Fit-Out", "src": "./images/projects/grandeur-ceramic-showroom.jpg", "href": "./projects/grandeur-ceramic-showroom.html", "alt": "Grandeur Ceramic Showroom in Kazanchis, Addis Ababa, Ethiopia"}, {"title": "Selam Cardiac Care Center", "category": "Interior · Healthcare", "src": "./images/projects/selam-cardiac-care-center.jpg", "href": "./projects/selam-cardiac-care-center.html", "alt": "Selam Cardiac Care Center reception in Piyasa, Addis Ababa, Ethiopia"}];
+    const grid = document.getElementById('addisProjectSlideshow');
+    if (!grid) return;
+
+    const tiles = Array.from(grid.querySelectorAll('.proj-tile'));
+    if (!tiles.length) return;
+
+    let order = [];
+    let cursor = 0;
+
+    function shuffle(items) {
+      const copy = items.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function nextProject() {
+      if (cursor >= order.length) {
+        order = shuffle(projects);
+        cursor = 0;
+      }
+      return order[cursor++];
+    }
+
+    function updateTile(tile, project) {
+      const img = tile.querySelector('img');
+      const category = tile.querySelector('.meta small');
+      const title = tile.querySelector('.meta h4');
+
+      tile.classList.add('is-changing');
+      window.setTimeout(() => {
+        tile.href = project.href;
+        img.src = project.src;
+        img.alt = project.alt;
+        category.textContent = project.category;
+        title.textContent = project.title;
+        window.requestAnimationFrame(() => tile.classList.remove('is-changing'));
+      }, 220);
+    }
+
+    // Start with a shuffled set so the first view is not always the same.
+    order = shuffle(projects);
+    tiles.forEach((tile) => updateTile(tile, nextProject()));
+
+    window.setInterval(() => {
+      // Refresh all five cards together to create a coordinated slideshow.
+      tiles.forEach((tile) => updateTile(tile, nextProject()));
+    }, 5000);
+  })();
+</script>
+
 </body>
 </html>
