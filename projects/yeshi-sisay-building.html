@@ -1,64 +1,166 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Yeshi Sisay Building, a 483 square meter mixed-use project in Bella, Addis Ababa, Ethiopia, by 2:20 Partners.">
+
   <title>Yeshi Sisay Building | 2:20 Partners</title>
-  <meta name="description" content="Yeshi Sisay Mixed-Use Building in Bella, Addis Ababa, Ethiopia." />
-  <link rel="stylesheet" href="../assets/site.css?v=8" />
+
+  <link rel="stylesheet" href="../assets/site.css?v=8">
+
   <style>
-    .ayat-hero { padding: 70px 0 35px; }
-    .ayat-media { padding: 20px 0 70px; }
+    .ayat-hero {
+      padding: 80px 0 55px;
+      background: var(--cream);
+    }
+
+    .ayat-hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(42px, 6vw, 72px);
+      font-weight: 300;
+      margin: 25px 0 15px;
+    }
+
+    .ayat-hero .it {
+      color: var(--gold);
+      font-style: italic;
+    }
+
+    .ayat-description {
+      max-width: 700px;
+      color: var(--ink-mid);
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .ayat-media {
+      padding: 50px 0 90px;
+    }
+
+    .ayat-media h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 38px;
+      font-weight: 400;
+      margin-bottom: 25px;
+    }
+
     .ayat-photo-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 20px;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
     }
+
     .ayat-photo-grid img {
-      display: block;
       width: 100%;
-      height: auto;
+      height: 500px;
       object-fit: contain;
+      display: block;
     }
-    @media (max-width: 700px) {
-      .ayat-photo-grid { grid-template-columns: 1fr; }
-      .ayat-photo-grid img { height: 260px; }
+
+    .ayat-back {
+      margin-top: 45px;
+    }
+
+    @media (max-width: 768px) {
+      .ayat-hero {
+        padding: 55px 0 35px;
+      }
+
+      .ayat-photo-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .ayat-photo-grid img {
+        height: 260px;
+      }
+
+      .ayat-media h2 {
+        font-size: 30px;
+      }
     }
   </style>
 </head>
+
 <body>
 
-  <div class="ayat-hero">
-    <div class="container">
-      <a href="/projects/index.html">← Back to Projects</a>
-      <div class="eyebrow">Mixed-Use</div>
-      <h1>Yeshi Sisay <span class="it">Building</span></h1>
-      <p>
-        A mixed-use building located in Bella, Addis Ababa, Ethiopia.
-      </p>
+<section class="ayat-hero">
+  <div class="container">
 
-      <div class="project-meta">
-        <span><strong>Location</strong>Bella</span>
-        <span><strong>City</strong>Addis Ababa</span>
-        <span><strong>Country</strong>Ethiopia</span>
-        <span><strong>Project Type</strong>Mixed-Use Building</span>
-        <span><strong>Area</strong>483 m²</span>
-      </div>
+    <div class="crumbs">
+      <a href="../">Home</a>
+      <span class="sep">/</span>
+      <a href="./">Projects</a>
+      <span class="sep">/</span>
+      <span>Yeshi Sisay Building</span>
     </div>
+
+    <div class="eyebrow">Mixed-Use</div>
+
+    <h1>Yeshi Sisay <span class="it">Building</span></h1>
+
+    <p class="ayat-description">
+      A mixed-use building located in Bella, Addis Ababa, Ethiopia.
+    </p>
+
+    <div class="project-meta">
+      <p><strong>Location:</strong> Bella</p>
+      <p><strong>City:</strong> Addis Ababa</p>
+      <p><strong>Country:</strong> Ethiopia</p>
+      <p><strong>Project Type:</strong> Mixed-Use Building</p>
+      <p><strong>Area:</strong> 483 m²</p>
+    </div>
+
   </div>
+</section>
 
-  <section class="ayat-media">
-    <div class="container">
-      <div class="ayat-photo-grid">
-        <img src="../images/projects/yeshi-sisay-building-1.jpg" alt="Yeshi Sisay Building" loading="lazy" />
-        <img src="../images/projects/yeshi-sisay-building-2.jpg" alt="Yeshi Sisay Building" loading="lazy" />
-        <img src="../images/projects/yeshi-sisay-building-3.jpg" alt="Yeshi Sisay Building" loading="lazy" />
-        <img src="../images/projects/yeshi-sisay-building-4.jpg" alt="Yeshi Sisay Building" loading="lazy" />
-        <img src="../images/projects/yeshi-sisay-building-5.jpg" alt="Yeshi Sisay Building" loading="lazy" />
-      </div>
+<section class="ayat-media">
+  <div class="container">
+
+    <h2>Project <span class="it">Gallery</span></h2>
+
+    <div class="ayat-photo-grid">
+
+      <img
+        src="../images/projects/yeshi-sisay-building-1.jpg"
+        alt="Yeshi Sisay Building - Main View"
+        loading="lazy"
+      >
+
+      <img
+        src="../images/projects/yeshi-sisay-building-2.jpg"
+        alt="Yeshi Sisay Building - Second View"
+        loading="lazy"
+      >
+
+      <img
+        src="../images/projects/yeshi-sisay-building-3.jpg"
+        alt="Yeshi Sisay Building - Third View"
+        loading="lazy"
+      >
+
+      <img
+        src="../images/projects/yeshi-sisay-building-4.jpg"
+        alt="Yeshi Sisay Building - Fourth View"
+        loading="lazy"
+      >
+
+      <img
+        src="../images/projects/yeshi-sisay-building-5.jpg"
+        alt="Yeshi Sisay Building - Fifth View"
+        loading="lazy"
+      >
+
     </div>
-  </section>
 
-  <script src="../assets/nav.js"></script>
+    <div class="ayat-back">
+      <a href="./" class="btn btn-dark">← Back to Projects</a>
+    </div>
+
+  </div>
+</section>
+
+<script src="../assets/nav.js" defer></script>
+
 </body>
 </html>
