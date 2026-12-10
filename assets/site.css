@@ -1151,3 +1151,28 @@ html:lang(am) .it, html:lang(am) em, html:lang(am) blockquote { font-style: norm
   }
 }
 
+/* Bella Apartment Building - Built-ins & Millwork */
+#built-ins-millwork-projects .cupboard-gallery {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 16px !important;
+  width: 100% !important;
+}
+
+#built-ins-millwork-projects .cupboard-gallery img {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 500px !important;
+  object-fit: contain !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 600px) {
+  #built-ins-millwork-projects .cupboard-gallery {
+    grid-template-columns: 1fr !important;
+  }
+
+  #built-ins-millwork-projects .cupboard-gallery img {
+    height: auto !important;
+  }
+}
