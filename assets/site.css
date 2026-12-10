@@ -1151,3 +1151,14 @@ html:lang(am) .it, html:lang(am) em, html:lang(am) blockquote { font-style: norm
   }
 }
 
+/* Bella Apartment Building - Built-ins mobile layout */
+@media (max-width: 600px) {
+  #built-ins-millwork-projects .cupboard-gallery {
+    grid-template-columns: 1fr !important;
+  }
+
+  #built-ins-millwork-projects .cupboard-gallery img {
+    height: auto !important;
+  }
+}
+
