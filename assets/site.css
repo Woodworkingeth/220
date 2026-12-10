@@ -1136,3 +1136,38 @@ html:lang(am) .it, html:lang(am) em, html:lang(am) blockquote { font-style: norm
     height: auto !important;
   }
 }
+
+/* Bella Apartment Building galleries */
+.bella-gallery {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 16px;
+  width: 100%;
+  max-width: 900px;
+  margin: 24px auto 0;
+  box-sizing: border-box;
+}
+
+.bella-gallery img {
+  width: 100%;
+  height: 500px;
+  object-fit: contain;
+  display: block;
+  box-sizing: border-box;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .bella-gallery {
+    grid-template-columns: 1fr !important;
+    width: 100%;
+    gap: 20px;
+  }
+
+  .bella-gallery img {
+    width: 100%;
+    height: auto;
+    max-height: 500px;
+    object-fit: contain;
+  }
+}
