@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Premier Medical Center Secondary Reception and Toilet Passage Area by 2:20 Partners.">
+  <meta name="description" content="Premier Medical Center Secondary Reception and Toilet Passage Area interior design and fitout by 2:20 Partners, Bole Bulbula, Addis Ababa, Ethiopia.">
 
   <title>Premier Medical Center Secondary Reception | 2:20 Partners</title>
 
@@ -17,49 +17,66 @@
 
     .ayat-hero h1 {
       font-family: 'Cormorant Garamond', serif;
-      font-size: clamp(42px, 6vw, 68px);
-      font-weight: 400;
-      color: var(--ink);
-      margin: 15px 0;
+      font-size: clamp(42px, 6vw, 72px);
+      font-weight: 300;
+      margin: 25px 0 15px;
     }
 
-    .ayat-hero h1 .it {
+    .ayat-hero .it {
       color: var(--gold);
       font-style: italic;
     }
 
     .ayat-description {
-      max-width: 750px;
+      max-width: 700px;
+      color: var(--ink-mid);
+      font-size: 16px;
       line-height: 1.8;
-      color: var(--muted);
-      margin-bottom: 30px;
     }
 
     .ayat-media {
-      padding: 55px 0 80px;
-      background: var(--cream);
+      padding: 50px 0 90px;
+    }
+
+    .ayat-media h2 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 38px;
+      font-weight: 400;
+      margin-bottom: 25px;
     }
 
     .ayat-photo-grid {
       display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-template-columns: 1fr 1fr;
       gap: 24px;
     }
 
     .ayat-photo-grid img {
-      display: block;
       width: 100%;
-      height: auto;
+      height: 500px;
       object-fit: contain;
+      display: block;
     }
 
     .ayat-back {
       margin-top: 45px;
     }
 
-    @media (max-width: 600px) {
+    @media (max-width: 768px) {
+      .ayat-hero {
+        padding: 55px 0 35px;
+      }
+
       .ayat-photo-grid {
         grid-template-columns: 1fr;
+      }
+
+      .ayat-photo-grid img {
+        height: 260px;
+      }
+
+      .ayat-media h2 {
+        font-size: 30px;
       }
     }
   </style>
@@ -67,61 +84,59 @@
 
 <body>
 
-  <section class="ayat-hero">
-    <div class="container">
+<section class="ayat-hero">
+  <div class="container">
 
-      <div class="crumbs">
-        <a href="/">Home</a> /
-        <a href="/projects/">Projects</a> /
-        Premier Medical Center Secondary Reception
-      </div>
+    <div class="crumbs">
+      <a href="../">Home</a>
+      <span class="sep">/</span>
+      <a href="./">Projects</a>
+      <span class="sep">/</span>
+      <span>Premier Medical Center Secondary Reception</span>
+    </div>
 
-      <span class="eyebrow">Interior & Fitout</span>
+    <div class="eyebrow">Interior & Fitout</div>
 
-      <h1>
-        Premier Medical Center
-        <span class="it">Secondary Reception</span>
-      </h1>
+    <h1>Premier Medical Center <span class="it">Secondary Reception</span></h1>
 
-      <p class="ayat-description">
-        Interior design and fitout of the secondary reception and toilet passage area at Premier Medical Center, combining laminated MDF, Wanza wood, UV panels, WPC panels and aluminium frame veneer cabinetry.
-      </p>
+    <p class="ayat-description">
+      Secondary reception and toilet passage area interior design and fitout at Premier Medical Center, Bole Bulbula, Addis Ababa, Ethiopia.
+    </p>
 
-      <div class="stats-row">
-        <span><strong>Location:</strong> Bole Bulbula</span>
-        <span><strong>City:</strong> Addis Ababa</span>
-        <span><strong>Country:</strong> Ethiopia</span>
-        <span><strong>Project Type:</strong> Interior & Fitout</span>
-      </div>
+    <div class="project-meta">
+      <p><strong>Location:</strong> Bole Bulbula</p>
+      <p><strong>City:</strong> Addis Ababa</p>
+      <p><strong>Country:</strong> Ethiopia</p>
+      <p><strong>Project Type:</strong> Interior & Fitout</p>
+      <p><strong>Materials:</strong> Standard laminated MDF, UV MDF, Wanza wood, UV panels, WPC panels and aluminium frame veneer cupboard</p>
+    </div>
 
-      <p><strong>Materials:</strong> Standard laminated MDF, UV MDF, Wanza wood, UV panels, WPC panels and aluminium frame veneer cupboard.</p>
+  </div>
+</section>
+
+<section class="ayat-media">
+  <div class="container">
+
+    <h2>Project <span class="it">Gallery</span></h2>
+
+    <div class="ayat-photo-grid">
+
+      <img src="../images/projects/premier-medical-center-secondary-reception-1.jpg"
+           alt="Premier Medical Center Secondary Reception - View 1" loading="lazy">
+
+      <img src="../images/projects/premier-medical-center-secondary-reception-2.jpg"
+           alt="Premier Medical Center Secondary Reception - View 2" loading="lazy">
 
     </div>
-  </section>
 
-  <section class="ayat-media">
-    <div class="container">
-
-      <h2>Project Gallery</h2>
-
-      <div class="ayat-photo-grid">
-
-        <img src="../images/projects/premier-medical-center-secondary-reception-1.jpg"
-             alt="Premier Medical Center Secondary Reception">
-
-        <img src="../images/projects/premier-medical-center-secondary-reception-2.jpg"
-             alt="Premier Medical Center Toilet Passage Area">
-
-      </div>
-
-      <div class="ayat-back">
-        <a href="/projects/">← Back to Projects</a>
-      </div>
-
+    <div class="ayat-back">
+      <a href="./" class="btn btn-dark">← Back to Projects</a>
     </div>
-  </section>
 
-  <script src="../assets/nav.js"></script>
+  </div>
+</section>
+
+<script src="../assets/nav.js" defer></script>
 
 </body>
 </html>
