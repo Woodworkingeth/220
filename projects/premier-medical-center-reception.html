@@ -46,15 +46,18 @@
     }
 
     .ayat-photo-grid {
+      display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
+      gap: 24px;
     }
 
     .ayat-photo-grid img {
-      height: 220px;
-     object-fit: contain;
+      width: 100%;
+      height: 500px;
+      object-fit: contain;
+      display: block;
     }
-    
+
     .ayat-back {
       margin-top: 45px;
     }
@@ -65,11 +68,13 @@
       }
 
       .ayat-photo-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
       }
 
       .ayat-photo-grid img {
-        height: 260px;
+        height: 220px;
+        object-fit: contain;
       }
 
       .ayat-media h2 {
@@ -92,7 +97,7 @@
       <span>Premier Medical Center Reception</span>
     </div>
 
-    <div class="eyebrow">Interior & Fitout</div>
+    <div class="eyebrow">Interior &amp; Fitout</div>
 
     <h1>Premier Medical Center <span class="it">Reception</span></h1>
 
@@ -105,7 +110,7 @@
       <p><strong>Location:</strong> Bole Bulbula</p>
       <p><strong>City:</strong> Addis Ababa</p>
       <p><strong>Country:</strong> Ethiopia</p>
-      <p><strong>Project Type:</strong> Interior & Fitout</p>
+      <p><strong>Project Type:</strong> Interior &amp; Fitout</p>
       <p><strong>Materials:</strong> Standard laminated MDF, UV MDF, Wanza wood, UV panels, WPC panels and aluminium frame veneer cupboard</p>
     </div>
 
@@ -119,19 +124,20 @@
 
     <div class="ayat-photo-grid">
 
-       <img src="../images/projects/premier-medical-center-reception-1.jpg"
-         alt="Premier Medical Center Reception - View 1" loading="lazy">
+      <img src="../images/projects/premier-medical-center-reception-1.jpg"
+           alt="Premier Medical Center Reception - View 1" loading="lazy">
 
-       <img src="../images/projects/premier-medical-center-reception-2.jpg"
-          alt="Premier Medical Center Reception - View 2" loading="lazy">
+      <img src="../images/projects/premier-medical-center-reception-2.jpg"
+           alt="Premier Medical Center Reception - View 2" loading="lazy">
 
-       <img src="../images/projects/premier-medical-center-reception-3.jpg"
-         alt="Premier Medical Center Reception - View 3" loading="lazy">
+      <img src="../images/projects/premier-medical-center-reception-3.jpg"
+           alt="Premier Medical Center Reception - View 3" loading="lazy">
 
-       <img src="../images/projects/premier-medical-center-reception-4.jpg"
-         alt="Premier Medical Center Reception - View 4" loading="lazy">
+      <img src="../images/projects/premier-medical-center-reception-4.jpg"
+           alt="Premier Medical Center Reception - View 4" loading="lazy">
 
     </div>
+
     <div class="ayat-back">
       <a href="./" class="btn btn-dark">← Back to Projects</a>
     </div>
